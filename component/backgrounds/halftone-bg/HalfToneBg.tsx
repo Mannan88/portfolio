@@ -137,7 +137,7 @@ export default function HalftoneBackground({
           what makes it safe to render children as a plain sibling right after it. */}
       <div
         ref={containerRef}
-        className="fixed inset-0 -z-10 h-full w-full overflow-hidden pointer-events-none"
+        className="fixed top-0 left-0 -z-10 w-full h-lvh overflow-hidden pointer-events-none"
       />
       {children}
     </>
